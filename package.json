@@ -1,0 +1,20 @@
+{
+  "name": "bot_discord_notification",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord alert bridge with HTTP-triggered endpoints and Discord message import for the iPhone app",
+  "main": "bot_receptor_http_vm.js",
+  "scripts": {
+    "start": "node bot_receptor_http_vm.js",
+    "check": "node --check bot_receptor_http_vm.js",
+    "dev": "node bot_receptor_http_vm.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

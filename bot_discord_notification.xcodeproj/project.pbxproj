@@ -1,0 +1,479 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0942C91821859591955E6DFC /* PreferenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44175F0D10A7CC1536AFB250 /* PreferenceStore.swift */; };
+		10775DD1D9B6757412D40987 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619AC61A227AF33398D8011E /* APIService.swift */; };
+		2C3140B1FCD1786196E7F400 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BFC97659CADF050B73D888F /* AppTypography.swift */; };
+		3AD04C2F68771072755DF9D3 /* NotificationPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = A87BCDB73D555F5424B25645 /* NotificationPreferences.swift */; };
+		3B8A21C21175643F9AB1FB57 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE2F09B2DE40026CA1EDB15 /* NotificationService.swift */; };
+		43313563ED1817EAC206B48E /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B659DAC3F51009F93B8D3B9A /* HomeView.swift */; };
+		465B97EDFDF73DC5D137CF41 /* NotificationPreference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29B2BDA4FDE43651739D3B9D /* NotificationPreference.swift */; };
+		4BAF958B706EFA084CF444E1 /* BotMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F3427B32F2096C73C37CB81 /* BotMessage.swift */; };
+		591C1A98C01987FE6BB5E1BA /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A8E7371A9BE8DAD8C1BC363 /* HomeViewModel.swift */; };
+		59257019472FF982631BA2E1 /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABB8FCDBBEB5CB8D37E2EB6B /* AppConstants.swift */; };
+		67EB76B7567D9574CFC7D5F3 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF12933F461B70D121387D64 /* PrimaryButton.swift */; };
+		9329CD963F8D055AD31E1E66 /* View+CardStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E66E39D7BB20B48F8776447 /* View+CardStyle.swift */; };
+		9CBBBFB2BBD93C1C6770C119 /* BotDiscordNotificationApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BC0CDB9FB3B64F5CD9E3D89 /* BotDiscordNotificationApp.swift */; };
+		9F5D4BDADCDFE63E16F8205B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D0101AC1299C33B340F02CD5 /* Assets.xcassets */; };
+		B179F906A11FDC4860319C7D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121A67B1C8EB4741ABA8E72C /* RootView.swift */; };
+		C05F4B032542ECF19DBDF409 /* PreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 450FFB04F0838EC5A2E87951 /* PreferencesStore.swift */; };
+		EF0A44287650C28CC3218AC8 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3583DB1D36C71A8945F1C0F3 /* AppColors.swift */; };
+		EFC5D2A1D60F750AB7D96B59 /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C37111E8212509D8183F0745 /* AppSpacing.swift */; };
+		F309F5007AC2D55A959E1997 /* AlertType.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE42C9EA67C918F7089353F /* AlertType.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0E66E39D7BB20B48F8776447 /* View+CardStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+CardStyle.swift"; sourceTree = "<group>"; };
+		121A67B1C8EB4741ABA8E72C /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		29B2BDA4FDE43651739D3B9D /* NotificationPreference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPreference.swift; sourceTree = "<group>"; };
+		2A8E7371A9BE8DAD8C1BC363 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		3583DB1D36C71A8945F1C0F3 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		44175F0D10A7CC1536AFB250 /* PreferenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceStore.swift; sourceTree = "<group>"; };
+		450FFB04F0838EC5A2E87951 /* PreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesStore.swift; sourceTree = "<group>"; };
+		619AC61A227AF33398D8011E /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		6BC0CDB9FB3B64F5CD9E3D89 /* BotDiscordNotificationApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BotDiscordNotificationApp.swift; sourceTree = "<group>"; };
+		6CCC55F0498F2B2F4ADD8047 /* bot_discord_notification.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = bot_discord_notification.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F3427B32F2096C73C37CB81 /* BotMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BotMessage.swift; sourceTree = "<group>"; };
+		7BFC97659CADF050B73D888F /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		A87BCDB73D555F5424B25645 /* NotificationPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPreferences.swift; sourceTree = "<group>"; };
+		ABB8FCDBBEB5CB8D37E2EB6B /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConstants.swift; sourceTree = "<group>"; };
+		AF12933F461B70D121387D64 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		B659DAC3F51009F93B8D3B9A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C37111E8212509D8183F0745 /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
+		CDE2F09B2DE40026CA1EDB15 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		CFE42C9EA67C918F7089353F /* AlertType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertType.swift; sourceTree = "<group>"; };
+		D0101AC1299C33B340F02CD5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		05F717656010C73F2222FC1B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2A8E7371A9BE8DAD8C1BC363 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		12EBEB2D191DEA8194BDFAB9 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				80E52F63B262EE3C8B750A0C /* DesignSystem */,
+				37B3CBDC65ECECC70370458D /* Extensions */,
+				99498431AD47E06708C7B1A1 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2CC90E7D0791761E8EC306E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6CCC55F0498F2B2F4ADD8047 /* bot_discord_notification.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		37B3CBDC65ECECC70370458D /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				0E66E39D7BB20B48F8776447 /* View+CardStyle.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		47FD081AD48992EDA35EDD0B /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				B659DAC3F51009F93B8D3B9A /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		6056152E896DA4ACEEFC35FC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CFE42C9EA67C918F7089353F /* AlertType.swift */,
+				6F3427B32F2096C73C37CB81 /* BotMessage.swift */,
+				29B2BDA4FDE43651739D3B9D /* NotificationPreference.swift */,
+				A87BCDB73D555F5424B25645 /* NotificationPreferences.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6CFF99967246EE871622251F = {
+			isa = PBXGroup;
+			children = (
+				F2E48DD33A89D779C9F0C735 /* bot_discord_notification */,
+				2CC90E7D0791761E8EC306E2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		71CE2B669FA2E74A1F3C7ABD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				47FD081AD48992EDA35EDD0B /* Home */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		80E52F63B262EE3C8B750A0C /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				3583DB1D36C71A8945F1C0F3 /* AppColors.swift */,
+				C37111E8212509D8183F0745 /* AppSpacing.swift */,
+				7BFC97659CADF050B73D888F /* AppTypography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		864704BFA1991FA1AF7D9125 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6BC0CDB9FB3B64F5CD9E3D89 /* BotDiscordNotificationApp.swift */,
+				121A67B1C8EB4741ABA8E72C /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		99498431AD47E06708C7B1A1 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				ABB8FCDBBEB5CB8D37E2EB6B /* AppConstants.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		ABDB74153C96DB46CFBE7D4B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				619AC61A227AF33398D8011E /* APIService.swift */,
+				CDE2F09B2DE40026CA1EDB15 /* NotificationService.swift */,
+				450FFB04F0838EC5A2E87951 /* PreferencesStore.swift */,
+				44175F0D10A7CC1536AFB250 /* PreferenceStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DD502FBEFAC0F2073D20510C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AF12933F461B70D121387D64 /* PrimaryButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F2E48DD33A89D779C9F0C735 /* bot_discord_notification */ = {
+			isa = PBXGroup;
+			children = (
+				864704BFA1991FA1AF7D9125 /* App */,
+				DD502FBEFAC0F2073D20510C /* Components */,
+				12EBEB2D191DEA8194BDFAB9 /* Core */,
+				6056152E896DA4ACEEFC35FC /* Models */,
+				F7A9A646E71B87B37DDA302E /* Resources */,
+				ABDB74153C96DB46CFBE7D4B /* Services */,
+				05F717656010C73F2222FC1B /* ViewModels */,
+				71CE2B669FA2E74A1F3C7ABD /* Views */,
+			);
+			path = bot_discord_notification;
+			sourceTree = "<group>";
+		};
+		F7A9A646E71B87B37DDA302E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D0101AC1299C33B340F02CD5 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		56E360F72741C55C2DA12844 /* bot_discord_notification */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 91B36E983105A50715725234 /* Build configuration list for PBXNativeTarget "bot_discord_notification" */;
+			buildPhases = (
+				A8833F3380DDAA045209D611 /* Sources */,
+				32A6B722BB81BFD8DDF04768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = bot_discord_notification;
+			packageProductDependencies = (
+			);
+			productName = bot_discord_notification;
+			productReference = 6CCC55F0498F2B2F4ADD8047 /* bot_discord_notification.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A420561241987AC74DA4F01D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2630;
+			};
+			buildConfigurationList = 5718C34EA5D4336949C22D27 /* Build configuration list for PBXProject "bot_discord_notification" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6CFF99967246EE871622251F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2CC90E7D0791761E8EC306E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				56E360F72741C55C2DA12844 /* bot_discord_notification */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		32A6B722BB81BFD8DDF04768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F5D4BDADCDFE63E16F8205B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A8833F3380DDAA045209D611 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10775DD1D9B6757412D40987 /* APIService.swift in Sources */,
+				F309F5007AC2D55A959E1997 /* AlertType.swift in Sources */,
+				EF0A44287650C28CC3218AC8 /* AppColors.swift in Sources */,
+				59257019472FF982631BA2E1 /* AppConstants.swift in Sources */,
+				EFC5D2A1D60F750AB7D96B59 /* AppSpacing.swift in Sources */,
+				2C3140B1FCD1786196E7F400 /* AppTypography.swift in Sources */,
+				9CBBBFB2BBD93C1C6770C119 /* BotDiscordNotificationApp.swift in Sources */,
+				4BAF958B706EFA084CF444E1 /* BotMessage.swift in Sources */,
+				43313563ED1817EAC206B48E /* HomeView.swift in Sources */,
+				591C1A98C01987FE6BB5E1BA /* HomeViewModel.swift in Sources */,
+				465B97EDFDF73DC5D137CF41 /* NotificationPreference.swift in Sources */,
+				3AD04C2F68771072755DF9D3 /* NotificationPreferences.swift in Sources */,
+				3B8A21C21175643F9AB1FB57 /* NotificationService.swift in Sources */,
+				0942C91821859591955E6DFC /* PreferenceStore.swift in Sources */,
+				C05F4B032542ECF19DBDF409 /* PreferencesStore.swift in Sources */,
+				67EB76B7567D9574CFC7D5F3 /* PrimaryButton.swift in Sources */,
+				B179F906A11FDC4860319C7D /* RootView.swift in Sources */,
+				9329CD963F8D055AD31E1E66 /* View+CardStyle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		05190C7D12A5098E0F8F55DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = bot_discord_notification/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ricky.botdiscordnotification;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		49F34D113729F79A990273E0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = BQC329466L;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = bot_discord_notification;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BC6FF2BA8922A1F3A8B95AF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = bot_discord_notification/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ricky.botdiscordnotification;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CB2F0FE6CE5671BB13A42C59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = BQC329466L;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = bot_discord_notification;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5718C34EA5D4336949C22D27 /* Build configuration list for PBXProject "bot_discord_notification" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC6FF2BA8922A1F3A8B95AF7 /* Debug */,
+				05190C7D12A5098E0F8F55DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		91B36E983105A50715725234 /* Build configuration list for PBXNativeTarget "bot_discord_notification" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CB2F0FE6CE5671BB13A42C59 /* Debug */,
+				49F34D113729F79A990273E0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A420561241987AC74DA4F01D /* Project object */;
+}

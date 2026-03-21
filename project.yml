@@ -1,0 +1,32 @@
+name: bot_discord_notification
+options:
+  deploymentTarget:
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: 5.0
+    PRODUCT_BUNDLE_IDENTIFIER: com.ricky.botdiscordnotification
+    GENERATE_INFOPLIST_FILE: NO
+    INFOPLIST_FILE: bot_discord_notification/Info.plist
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 1.0
+targets:
+  bot_discord_notification:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: bot_discord_notification
+        excludes:
+          - Resources/Preview Content
+    resources:
+      - path: bot_discord_notification/Resources
+    settings:
+      base:
+        PRODUCT_NAME: "bot_discord_notification"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    scheme:
+      testTargets: []

@@ -1,0 +1,16 @@
+[Unit]
+Description=Plasma Corp HTTP helper bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=josenriquefelix
+WorkingDirectory=/home/josenriquefelix/bot-receptor-http
+ExecStart=/usr/bin/node /home/josenriquefelix/bot-receptor-http/index_bot_receptor_http.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
