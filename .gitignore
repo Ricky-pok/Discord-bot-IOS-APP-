@@ -1,0 +1,33 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Secrets / credentials
+vision-sa-key.json
+*.pem
+*.key
+
+# SQLite database (runtime)
+bot.db
+bot.db-shm
+bot.db-wal
+
+# Runtime state files (bot regenerates these)
+**/events.json
+**/logs.json
+
+# Backups
+*.bak
+*.pre-*-bak
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+
+# PM2
+dump.pm2
+.pm2/
